@@ -1,0 +1,227 @@
+{
+  "invoices": [
+    {
+      "id": "954be520-f2ba-485f-99b8-8f95e726ef6e",
+      "invoiceNumber": "INV-2026-281",
+      "clientName": "Lilly Enterprises",
+      "clientEmail": "billing@wayne.com",
+      "clientAddress": "1007 Mountain Drive, Gotham",
+      "date": "2026-05-23",
+      "dueDate": "2026-06-06",
+      "status": "Draft",
+      "items": [
+        {
+          "id": "pg7fadkb5",
+          "description": "Batmobile Calibration",
+          "quantity": 2,
+          "rate": 50000
+        },
+        {
+          "id": "31t80x7is",
+          "description": "R&D Consultation",
+          "quantity": 15,
+          "rate": 600
+        }
+      ],
+      "payments": [],
+      "notes": "Confidential service."
+    },
+    {
+      "id": "2af35c7f-8a61-4a65-8120-3932c6fe48f6",
+      "invoiceNumber": "INV-2026-560",
+      "clientName": "Max Enterprises",
+      "clientEmail": "",
+      "clientAddress": "1007 Mountain Drive, Gotham",
+      "date": "2026-05-23",
+      "dueDate": "2026-06-06",
+      "status": "Draft",
+      "items": [
+        {
+          "id": "n4hrwf8gf",
+          "description": "Batmobile Calibration",
+          "quantity": 2,
+          "rate": 50000
+        },
+        {
+          "id": "tj95wgrhl",
+          "description": "R&D Consultation",
+          "quantity": 15,
+          "rate": 600
+        }
+      ],
+      "payments": [],
+      "notes": "Confidential service. Due date set for 30 days from now (2026)."
+    },
+    {
+      "id": "4f891e4b-3758-46a8-bde0-34684a6735b4",
+      "invoiceNumber": "INV-2026-466",
+      "clientName": "Wayne Enterprises",
+      "clientEmail": "billing@wayne.com",
+      "clientAddress": "1007 Mountain Drive, Gotham",
+      "date": "2026-05-23",
+      "dueDate": "2026-06-06",
+      "status": "Draft",
+      "items": [
+        {
+          "id": "oujxk0cez",
+          "description": "Batmobile Calibration",
+          "quantity": 2,
+          "rate": 50000
+        },
+        {
+          "id": "s0dzhl7oh",
+          "description": "R&D Consultation",
+          "quantity": 15,
+          "rate": 600
+        }
+      ],
+      "payments": [],
+      "notes": "Confidential service."
+    },
+    {
+      "id": "1b58bd81-8b10-44e8-ae79-ae9ef2cbdff5",
+      "invoiceNumber": "INV-2026-209",
+      "clientName": "Wayne Enterprises",
+      "clientEmail": "billing@wayne.com",
+      "clientAddress": "1007 Mountain Drive, Gotham",
+      "date": "2026-05-23",
+      "dueDate": "2026-06-06",
+      "status": "Draft",
+      "items": [
+        {
+          "id": "nmh8i6njq",
+          "description": "Batmobile Calibration",
+          "quantity": 2,
+          "rate": 50000
+        },
+        {
+          "id": "o4ti7s5j7",
+          "description": "R&D Consultation",
+          "quantity": 15,
+          "rate": 600
+        }
+      ],
+      "payments": [],
+      "notes": "Confidential service."
+    },
+    {
+      "id": "74a5e769-75fa-4cd5-9279-de03049e9481",
+      "invoiceNumber": "INV-2026-467",
+      "clientName": "",
+      "clientEmail": "",
+      "clientAddress": "",
+      "date": "2026-05-23",
+      "dueDate": "2026-06-06",
+      "status": "Draft",
+      "items": [
+        {
+          "id": "4au0i2ilt",
+          "description": "",
+          "quantity": 1,
+          "rate": 0
+        }
+      ],
+      "payments": [],
+      "notes": ""
+    },
+    {
+      "id": "1a396ce8-5629-43e0-ae4e-483c5711f5bb",
+      "invoiceNumber": "INV-2026-032",
+      "clientName": "Wayne Enterprises",
+      "clientEmail": "billing@wayne.com",
+      "clientAddress": "1007 Mountain Drive, Gotham",
+      "date": "2026-05-23",
+      "dueDate": "2026-06-06",
+      "status": "Draft",
+      "items": [
+        {
+          "id": "qd5slnyuf",
+          "description": "Batmobile Calibration",
+          "quantity": 2,
+          "rate": 50000
+        },
+        {
+          "id": "fhxvv4tb5",
+          "description": "R&D Consultation",
+          "quantity": 15,
+          "rate": 600
+        }
+      ],
+      "payments": [],
+      "notes": "Confidential service."
+    },
+    {
+      "id": "ed9c9abe-33ec-46b3-859c-d917c41fab21",
+      "invoiceNumber": "INV-2026-983",
+      "clientName": "",
+      "clientEmail": "",
+      "clientAddress": "",
+      "date": "2026-05-23",
+      "dueDate": "2026-06-06",
+      "status": "Draft",
+      "items": [
+        {
+          "id": "cdjc8z9pz",
+          "description": "",
+          "quantity": 1,
+          "rate": 0
+        }
+      ],
+      "payments": [],
+      "notes": ""
+    },
+    {
+      "id": "inv-0001",
+      "invoiceNumber": "INV-2026-001",
+      "clientName": "Neon GmbH",
+      "clientEmail": "contact@neon-gmbh.de",
+      "clientAddress": "Friedrichstraße 12\n10117 Berlin\nDeutschland",
+      "date": "2026-05-01",
+      "dueDate": "2026-05-15",
+      "status": "Sent",
+      "items": [
+        {
+          "id": "item-0001",
+          "description": "Consulting Services",
+          "quantity": 3,
+          "rate": 120
+        },
+        {
+          "id": "item-0002",
+          "description": "UX Review",
+          "quantity": 1,
+          "rate": 320
+        }
+      ],
+      "payments": [],
+      "notes": "Please pay within 14 days."
+    },
+    {
+      "id": "inv-0002",
+      "invoiceNumber": "INV-2026-002",
+      "clientName": "AlpenTech AG",
+      "clientEmail": "billing@alpentech.de",
+      "clientAddress": "Bahnhofstraße 23\n80335 München\nDeutschland",
+      "date": "2026-04-20",
+      "dueDate": "2026-05-04",
+      "status": "Paid",
+      "items": [
+        {
+          "id": "item-0003",
+          "description": "Software license",
+          "quantity": 1,
+          "rate": 950
+        }
+      ],
+      "payments": [
+        {
+          "id": "pay-0001",
+          "date": "2026-04-25",
+          "amount": 950,
+          "method": "SEPA Überweisung"
+        }
+      ],
+      "notes": "Vielen Dank für Ihre schnelle Zahlung."
+    }
+  ]
+}
